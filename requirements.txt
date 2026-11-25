@@ -1,0 +1,10 @@
+osmnx
+networkx
+scikit-fuzzy
+pytesseract
+geopy
+folium
+pandas
+numpy
+matplotlib
+ipywidgets
