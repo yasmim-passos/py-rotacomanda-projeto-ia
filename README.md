@@ -30,3 +30,8 @@ Foto (JPG/PNG) de um cupom impresso, uma comanda por foto, com:
 - horário do pedido (`19:42` ou `19h42`);
 - linha de endereço começando com `Endereço:`, `Rua`, `Av.`, `Travessa`…, e linha `Bairro:`;
 - itens do pedido.
+
+## Equipe
+
+* Igor Dias ([@iidias](https://github.com/iidias/))
+* Yasmim Passos ([@yasmim-passos](https://github.com/yasmim-passos/))
